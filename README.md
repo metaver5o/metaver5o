@@ -7,10 +7,10 @@
 Curitiba, Brazil (UTC-3) · remote-first · keys · chains · agents
 </p>
 
-> *I've seen things you people wouldn't believe.*
-> *Hard forks burning off the shoulder of 250 chains.*
-> *I watched signing ceremonies glitter in the dark near the KMS gate.*
-> *Fifty million in keys, and not one of them lost.*
+>*I've seen things you people wouldn't believe.*
+> *250 chains forking in the dark, and I kept them signing.*
+> *Ceremonies glittering at the KMS gate.*
+> *Fifty million in keys. Not one lost. Not one leaked.*
 > *All those moments will be lost in time, like tears in rain…*
 > ***unless they're signed, hashed, and anchored on-chain.***
 
